@@ -1,12 +1,8 @@
 ### Hey, I'm Raul
 
-I run product & engineering at **[4MDG](https://4mdg.com.br)**: master data for companies on SAP, TOTVS and Oracle. On the side I ship weird stuff.
+I run product & engineering at **[4MDG](https://4mdg.com.br)**: master data for companies on SAP, TOTVS and Oracle. On the side, I work on weird stuff.
 
-Contributing to [Apache NiFi](https://github.com/apache/nifi/pulls?q=is%3Apr+author%3ARarasinhoo+is%3Amerged) · [OmniWM](https://github.com/OmniNull/OmniWM/pulls?q=is%3Apr+author%3ARarasinhoo)
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,bun,react,swift,py,postgres,elasticsearch,aws,docker,githubactions&perline=11" alt="Tech stack" />
-</p>
+Contributing to [Apache NiFi](https://github.com/apache/nifi/pulls?q=is%3Apr+author%3ARarasinhoo+is%3Amerged) · [OmniWM](https://github.com/OmniNull/OmniWM/pulls?q=is%3Apr+author%3ARarasinhoo) · [pgAdmin](https://github.com/pgadmin-org/pgadmin4/pulls?q=is%3Apr+author%3ARarasinhoo)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rarasinhoo/Rarasinhoo/output/github-snake-dark.svg" />
