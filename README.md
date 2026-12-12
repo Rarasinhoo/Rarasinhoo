@@ -1,6 +1,8 @@
 ### Hey, I'm Raul
 
-I run product & engineering at **[4MDG](https://4mdg.com.br)**: master data for companies on SAP, TOTVS and Oracle. On the side, I work on weird stuff.
+I run product & engineering at **[4MDG](https://4mdg.com.br)**.
+
+I haven't written code by hand in a while, I love Bun, and I will fight anyone about slow CI. On the side, I work on weird stuff.
 
 Contributing to [Apache NiFi](https://github.com/apache/nifi/pulls?q=is%3Apr+author%3ARarasinhoo+is%3Amerged) · [OmniWM](https://github.com/OmniNull/OmniWM/pulls?q=is%3Apr+author%3ARarasinhoo) · [pgAdmin](https://github.com/pgadmin-org/pgadmin4/pulls?q=is%3Apr+author%3ARarasinhoo)
 
